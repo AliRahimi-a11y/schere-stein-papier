@@ -1,4 +1,5 @@
 [app]
+android.api = 35
 
 title = Schere Stein Papier
 package.name = scheresteinpapier
