@@ -1,6 +1,5 @@
 [app]
-android.api = 35
-
+android.build_tools_version = 35.0.0
 title = Schere Stein Papier
 package.name = scheresteinpapier
 package.domain = org.alirahimi
